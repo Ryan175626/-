@@ -1,0 +1,11 @@
+{
+    "database": {
+        "server": "localhost",
+        "database_name": "quant_db",
+        "driver": "ODBC Driver 17 for SQL Server"
+    },
+    "model_settings": {
+        "lookback_window": 60,
+        "batch_size": 32
+    }
+}
